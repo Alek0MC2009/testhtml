@@ -1,0 +1,35 @@
+:root {
+    /* Fondo */
+    --color-bg: #1E2A38;
+    /* Tarjetas / contenedores */
+    --color-card: #2EC4B6;
+    /* Texto principal */
+    --color-text: #FFFFFF;
+    /* Texto secundario / subtítulos */
+    --color-subtitle: #FFD166;
+    /* Links / botones */
+    --color-accent: #FF5C8D;
+    /* Detalles / hover */
+    --color-hover: #9EF01A;
+}
+
+
+body {
+    background-color: var(--color-bg);
+    
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: var(--color-card);
+}
+
+
+#info p, li{
+    color: var(--color-text);
+    
+}
